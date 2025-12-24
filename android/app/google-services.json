@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "591901712310",
+    "project_id": "flutterchatapp-73682",
+    "storage_bucket": "flutterchatapp-73682.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:591901712310:android:22e499c8249532a3f22b17",
+        "android_client_info": {
+          "package_name": "com.example.chitchat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwRZTDGClTb-95yGqiMJbJuOr9yrHTAo4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
